@@ -1,0 +1,8 @@
+node_modules
+coverage
+client/dist
+data
+.git
+.github
+*.md
+.env

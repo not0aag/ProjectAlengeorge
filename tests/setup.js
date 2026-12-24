@@ -1,0 +1,13 @@
+process.env.NODE_ENV = 'test';
+process.env.JWT_SECRET = 'test-jwt-secret-value-with-enough-length-0123456789';
+process.env.COOKIE_SECRET = 'test-cookie-secret-value-with-enough-length-012345';
+process.env.CSRF_SECRET = 'test-csrf-secret-value-with-enough-length-01234567';
+process.env.COOKIE_SECURE = 'false';
+process.env.EXPOSE_DEV_RESET_LINKS = 'true';
+process.env.AUTH_RATE_LIMIT_MAX = '8';
+process.env.RATE_LIMIT_MAX = '200';
+process.env.LOCKOUT_THRESHOLD = '5';
+process.env.LOCKOUT_BASE_SECONDS = '2';
+process.env.LOCKOUT_MAX_SECONDS = '8';
+process.env.ACCESS_TOKEN_TTL_SECONDS = '900';
+process.env.REFRESH_TOKEN_TTL_SECONDS = '604800';
